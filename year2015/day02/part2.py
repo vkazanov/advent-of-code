@@ -1,19 +1,20 @@
 import functools
 import operator
 
-def surface(l, w, h):
+def ribbon(l, w, h):
     s = 2*l*w + 2*w*h + 2*h*l
-    s += functools.reduce(operator.mul, sorted([l, w, h])[:2])
-    return s
 
-assert(surface(2,3,4) == 58)
-assert(surface(1,1,10) == 43)
-assert(surface(1,19,6) == 284)
+    s1, s2, s3 = sorted([l, w, h])
+    return 2*s1 + 2*s2 + s1*s2*s3
+
+assert(ribbon(2,3,4) == 34)
+assert(ribbon(1,1,10) == 14)
 
 acc = 0
 for line in open("input.txt", "r").readlines():
     l, w, h = map(int, line.strip().split("x"))
-    s = surface(l,w,h)
+    s = ribbon(l,w,h)
     print(l, w, h, " to ", s)
     acc += s
-assert(acc == 1588178)
+
+assert(acc == 3783758)
