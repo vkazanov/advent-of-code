@@ -6,3 +6,7 @@ author. So the intention is to at least take a shot at few of these.
 * Day 1
 
 A trivial input iteration problem.
+
+* Day 2
+
+Basic math, only bits of care required.
