@@ -14,3 +14,7 @@ Basic math, only bits of care required.
 * Day 3
 
 Iteration over characters, only basic Python constructs required.
+
+* Day 4
+
+Brute force over md5 hashes. Am I missing something?
