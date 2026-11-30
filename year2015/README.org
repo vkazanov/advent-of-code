@@ -1,7 +1,7 @@
 * Just a playground
 
 Year 2015 is mostly interesting historically, as the first puzzle set published by the
-author. So the intention is to at least take a shot at few of these.
+author. So the intention is to at least take a shot at a few of these.
 
 * Day 1
 
@@ -10,3 +10,7 @@ A trivial input iteration problem.
 * Day 2
 
 Basic math, only bits of care required.
+
+* Day 3
+
+Iteration over characters, only basic Python constructs required.
