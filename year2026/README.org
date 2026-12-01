@@ -1,0 +1,8 @@
+* Polish of advent-mode
+
+So, I decided to focus on making https://github.com/vkazanov/advent-mode/ as streamlined
+as possible. So boring Python again.
+
+* Day 1
+
+Trivial input counting.
