@@ -6,3 +6,7 @@ as possible. So boring Python again.
 * Day 1
 
 Trivial input counting.
+
+* Day 2
+
+Reading comprehension and smart sorting.
