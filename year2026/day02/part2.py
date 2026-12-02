@@ -19,7 +19,6 @@ ans4 = 103
 
 
 PATTERN = "roygbv"
-ORDER  = {"r": 0, "o": 5, "y":4, "g": 3, "b": 2, "v":1, }
 
 def walk(program):
     steps = 0
@@ -30,7 +29,7 @@ def walk(program):
     return steps
 
 def optim(inp):
-    return sorted(inp, key=ORDER.get)
+    return sorted(inp, key="rvbgyo".index)
 
 assert walk(optim(ex1)) == ans1
 assert walk(optim(ex2)) == ans2
