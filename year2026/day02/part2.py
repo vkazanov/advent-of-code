@@ -19,21 +19,18 @@ ans4 = 103
 
 
 PATTERN = "roygbv"
-PATTERN_ORDER  = {"r": 0}
-for i, c in enumerate(PATTERN[1:], start=1):
-    PATTERN_ORDER[c] = len(PATTERN) - i
+ORDER  = {"r": 0, "o": 5, "y":4, "g": 3, "b": 2, "v":1, }
 
 def walk(program):
-    this = 0
+    steps = 0
     for c in program:
-        print(c)
-        this += 1
-        while c != PATTERN[this % len(PATTERN)]:
-            this += 1
-    return this
+        steps += 1
+        while c != PATTERN[steps % len(PATTERN)]:
+            steps += 1
+    return steps
 
 def optim(inp):
-    return sorted(inp, key=lambda c: PATTERN_ORDER[c])
+    return sorted(inp, key=ORDER.get)
 
 assert walk(optim(ex1)) == ans1
 assert walk(optim(ex2)) == ans2
