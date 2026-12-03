@@ -10,3 +10,8 @@ Trivial input counting.
 * Day 2
 
 Reading comprehension and smart sorting.
+
+* Day 3
+
+Squares on a grid. Took longer than expected as I had to debug the rotation logic. I
+suspected that it can be more efficient.
