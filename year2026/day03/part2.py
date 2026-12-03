@@ -84,7 +84,7 @@ def count_squares(tree_set):
         (this_col, this_row), (that_col, that_row)  = this, that
 
         # Every box has 4 equal sides. Need to avoid counting boxes multiple times. Only
-        # one side of every box should be eligible for the check.
+        # one side of every box should be eligible.
         #
         # Let's pick the side that goes right, or right/down.
         #
