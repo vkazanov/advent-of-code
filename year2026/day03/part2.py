@@ -93,10 +93,7 @@ def count_squares(tree_set):
             col_diff = that_col - this_col
             row_diff = that_row - this_row
 
-            one = this_col + col_diff, this_row + row_diff
-            if one not in tree_set: continue
-
-            two = one[0] - row_diff, one[1] + col_diff
+            two = that_col - row_diff, that_row + col_diff
             if two not in tree_set: continue
 
             three = two[0] - col_diff, two[1] - row_diff
