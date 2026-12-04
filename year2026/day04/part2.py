@@ -5,19 +5,13 @@ import operator
 import math
 
 def count(inp):
-    for l in range(1, len(inp) + 1):
-        prefix = inp[:l]
-        for pref_i, pref_c in enumerate(prefix):
-            sub_chars = inp[pref_i::len(prefix)]
-            sub_chars_counts = Counter(sub_chars)
-            if len(sub_chars_counts.items())  == 1:
-                continue
-            elif len(sub_chars_counts.items()) == 2 and '?' in sub_chars_counts:
-                continue
-            else:
+    for pref_len in range(1, len(inp) + 1):
+        for pref_i in range(pref_len):
+            chars = "".join(c for c in inp[pref_i::pref_len] if c != '?')
+            if len(Counter(chars))  > 1:
                 break
         else:
-            return len(prefix)
+            return pref_len
 
 
 line = "".join(l.strip() for l in open("input.txt", "r").readlines())
