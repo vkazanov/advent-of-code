@@ -15,3 +15,9 @@ Reading comprehension and smart sorting.
 
 Squares on a grid. Took longer than expected as I had to debug the rotation logic. I
 suspected that it can be more efficient.
+
+* Day 4
+
+For a brief second I thought this would one of those DP problems but it turned out to be a
+pleasant prefix trick checking problem. When done right - fast and solves part 2 easy,
+when not - adds trouble.
